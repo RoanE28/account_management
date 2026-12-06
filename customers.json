@@ -1,0 +1,14 @@
+[
+    {
+        "customer_id": 1,
+        "name": "Max"
+    },
+    {
+        "customer_id": 2,
+        "name": "Lucy"
+    },
+    {
+        "customer_id": 3,
+        "name": "John"
+    }
+]

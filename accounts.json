@@ -1,0 +1,38 @@
+[
+    {
+        "account_type": "Current",
+        "account_number": 1004,
+        "customer_id": 2,
+        "balance": 0,
+        "overdraft_limit": 1000,
+        "transactions": []
+    },
+    {
+        "account_type": "Current",
+        "account_number": 1006,
+        "customer_id": 1,
+        "balance": 0,
+        "overdraft_limit": 1000,
+        "transactions": []
+    },
+    {
+        "account_type": "Current",
+        "account_number": 1008,
+        "customer_id": 1,
+        "balance": 95.0,
+        "overdraft_limit": 1000,
+        "transactions": [
+            "Deposit: $100.0",
+            "Deposit: $100.0",
+            "Withdraw: - $50.0"
+        ]
+    },
+    {
+        "account_type": "Savings",
+        "account_number": 1010,
+        "customer_id": 3,
+        "balance": 0,
+        "interest_rate": 5,
+        "transactions": []
+    }
+]
